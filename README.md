@@ -12,14 +12,14 @@ This project documents my understanding of the **core responsibilities of a Secu
 
 Through scenario-based questions and validated answers, I explored:
 
-- Human risk & security awareness 👤  
-- Secure-by-design philosophy 🏗️  
-- Security policy enforcement & exceptions 📜  
-- Asset management & inventory 🗂️  
-- Disaster recovery & crisis management 🚨  
-- Tabletop security exercises 🧪  
-- Change management & secure evolution 🔄  
-- The real-world role of a Security Engineer 🧑🏽‍💻  
+- Human risk & security awareness 
+- Secure-by-design philosophy 
+- Security policy enforcement & exceptions   
+- Asset management & inventory 
+- Disaster recovery & crisis management   
+- Tabletop security exercises  
+- Change management & secure evolution   
+- The real-world role of a Security Engineer   
 
 Each concept is supported with screenshots, explanations, and direct takeaways showing not just theory, but applied security thinking.
 
@@ -112,9 +112,9 @@ A Security Engineer:
 
 ## 🚀 Why This Project Matters
 
-This project demonstrates that I understand how security operates inside real organisations,  not just tools, but **risk management, business continuity, governance, and engineering discipline.**
+This project demonstrates that I understand how security operates within real organisations, encompassing not only tools but also **risk management, business continuity, governance, and engineering disciplines. ****
 
-It reflects the mindset of a future **Security Engineer / SOC / IAM professional**.
+It reflects the mindset of a future security engineer, SOC / IAM professional.
 
 ---
 
